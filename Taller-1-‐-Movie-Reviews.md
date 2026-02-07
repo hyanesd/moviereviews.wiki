@@ -5,7 +5,7 @@ Estudiante: Hellen Yanes Doria
 En este repositorio se encuentra el desarrollo del taller. 
 
 ## Página principal con todas las películas
-<img width="1470" height="956" alt="6" src="https://github.com/user-attachments/assets/5e2bc1be-a39b-47a7-818a-62d33413ea3c" />
+<img src="https://github.com/user-attachments/assets/5e2bc1be-a39b-47a7-818a-62d33413ea3c" />
 
 ## Página About 
 <img width="1470" height="956" alt="2" src="https://github.com/user-attachments/assets/c49f4a4d-e708-4a97-a5eb-dd06b3cd8599" />
